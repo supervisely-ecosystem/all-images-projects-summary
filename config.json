@@ -1,6 +1,7 @@
 {
   "name": "all-images-projects-summary",
   "type": "app",
+  "instance_version": "6.15.60",
   "categories": [
     "Images"
   ],
